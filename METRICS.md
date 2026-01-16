@@ -187,4 +187,4 @@ As seguintes métricas são coletadas automaticamente via `prometheus-net.AspNet
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/METRICS.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/METRICS.md)

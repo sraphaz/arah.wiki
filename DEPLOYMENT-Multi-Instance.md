@@ -256,4 +256,4 @@ curl http://loadbalancer/health
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/DEPLOYMENT_MULTI_INSTANCE.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/DEPLOYMENT_MULTI_INSTANCE.md)

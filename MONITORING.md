@@ -186,4 +186,4 @@ datasources:
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/MONITORING.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/MONITORING.md)

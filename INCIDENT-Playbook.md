@@ -223,4 +223,4 @@ psql -h localhost -U araponga -d araponga -c "SELECT COUNT(*) FROM outbox_messag
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/INCIDENT_PLAYBOOK.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/INCIDENT_PLAYBOOK.md)

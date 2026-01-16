@@ -416,4 +416,4 @@ Quando um checkout é marcado como `Paid`, o dinheiro fica no gateway mas **não
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/backlog-api/FASE7.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/backlog-api/FASE7.md)

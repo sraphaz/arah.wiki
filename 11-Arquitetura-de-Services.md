@@ -240,4 +240,4 @@ O `PostFilterService` atualmente carrega todos os posts antes de filtrar. Para g
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/11_ARCHITECTURE_SERVICES.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/11_ARCHITECTURE_SERVICES.md)

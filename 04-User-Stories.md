@@ -223,4 +223,4 @@ Com base no estado atual documentado no projeto, já existem entregas relacionad
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/04_USER_STORIES.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/04_USER_STORIES.md)

@@ -498,4 +498,4 @@ Todas as funcionalidades são configuráveis via `appsettings.json`:
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/40_CHANGELOG.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/40_CHANGELOG.md)

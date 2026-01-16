@@ -536,4 +536,4 @@ A arquitetura e solida e permite evolucao, mas precisa de refinamentos para esca
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/21_CODE_REVIEW.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/21_CODE_REVIEW.md)

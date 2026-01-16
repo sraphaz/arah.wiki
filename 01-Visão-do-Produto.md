@@ -50,4 +50,4 @@ O território físico é a unidade central e a presença no território é requi
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/01_PRODUCT_VISION.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/01_PRODUCT_VISION.md)

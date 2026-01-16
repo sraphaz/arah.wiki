@@ -163,4 +163,4 @@ O conteúdo do arquivo fica em `IFileStorage` (local ou S3/MinIO).
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/33_ADMIN_SYSTEM_CONFIG_WORKQUEUE.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/33_ADMIN_SYSTEM_CONFIG_WORKQUEUE.md)

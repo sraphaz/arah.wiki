@@ -553,4 +553,4 @@ Implementar sistema completo de **saúde territorial e monitoramento** que:
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/backlog-api/FASE18.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/backlog-api/FASE18.md)

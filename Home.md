@@ -113,11 +113,14 @@
 
 ---
 
+---
+
 ## 🔗 Links Úteis
 
 - [Repositório Principal](https://github.com/sraphaz/araponga)
-- [Documentação Completa no Repositório](https://github.com/sraphaz/araponga/tree/main/docs/backlog-api)
+- [Documentação Completa no Repositório](https://github.com/sraphaz/araponga/tree/main/docs)
+- [Backlog API no Repositório](https://github.com/sraphaz/araponga/tree/main/docs/backlog-api)
 
 ---
 
-**⭐ Ver**: [Reorganização Estratégica Final](Reorganização-Estratégica-Final) para análise detalhada
+**⭐ Ver**: [Reorganização Estratégica Final](Reorganização-Estratégica-Final) para análise detalhada do backlog

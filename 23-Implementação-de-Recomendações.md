@@ -171,4 +171,4 @@ Todas as recomendações foram **implementadas com sucesso**:
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/23_IMPLEMENTATION_RECOMMENDATIONS.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/23_IMPLEMENTATION_RECOMMENDATIONS.md)

@@ -543,4 +543,4 @@ Implementar cache distribuído quando houver múltiplas instâncias da aplicaç�
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/51_PRODUCAO_PLANO_DESEJAVEIS.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/51_PRODUCAO_PLANO_DESEJAVEIS.md)

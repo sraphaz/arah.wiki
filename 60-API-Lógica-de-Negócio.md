@@ -1388,4 +1388,4 @@ Todas as operações de chat devem checar flags antes de qualquer acesso ao banc
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/60_API_LÓGICA_NEGÓCIO.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/60_API_LÓGICA_NEGÓCIO.md)

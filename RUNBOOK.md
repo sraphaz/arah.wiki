@@ -198,4 +198,4 @@ env | grep -E "JWT|CORS|ConnectionStrings" > env_backup.txt
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/RUNBOOK.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/RUNBOOK.md)

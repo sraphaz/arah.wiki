@@ -578,4 +578,4 @@ A arquitetura limpa facilita manutenção e evolução do sistema. Observabilida
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/22_COHESION_AND_TESTS.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/22_COHESION_AND_TESTS.md)

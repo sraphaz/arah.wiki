@@ -237,4 +237,4 @@ Este documento registra decisões arquiteturais importantes tomadas durante o de
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/10_ARCHITECTURE_DECISIONS.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/10_ARCHITECTURE_DECISIONS.md)

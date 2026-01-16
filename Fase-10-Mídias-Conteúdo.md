@@ -378,4 +378,4 @@ Integrar mídias (imagens, vídeos) em todas as funcionalidades de conteúdo, pe
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/backlog-api/FASE10.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/backlog-api/FASE10.md)

@@ -446,4 +446,4 @@ Implementar um **conector de envio de emails** para que a plataforma possa envia
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/backlog-api/FASE13.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/backlog-api/FASE13.md)

@@ -394,4 +394,4 @@ O Araponga já possui **67% de correlação** com funcionalidades de plataformas
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/backlog-api/MAPA_CORRELACAO_FUNCIONALIDADES.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/backlog-api/MAPA_CORRELACAO_FUNCIONALIDADES.md)

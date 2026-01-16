@@ -24,4 +24,4 @@ O Developer Portal fica em `https://devportal.araponga.app/` e é servido pelo G
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/13_DOMAIN_ROUTING.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/13_DOMAIN_ROUTING.md)

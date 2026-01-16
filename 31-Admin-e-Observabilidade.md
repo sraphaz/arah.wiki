@@ -24,4 +24,4 @@ com foco em transparência operacional e suporte à moderação.
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/31_ADMIN_OBSERVABILITY.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/31_ADMIN_OBSERVABILITY.md)

@@ -44,4 +44,4 @@ Abra issues no GitHub com:
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/41_CONTRIBUTING.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/41_CONTRIBUTING.md)

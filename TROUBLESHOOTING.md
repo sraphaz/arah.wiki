@@ -236,4 +236,4 @@ psql -h localhost -U araponga -d araponga
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/TROUBLESHOOTING.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/TROUBLESHOOTING.md)

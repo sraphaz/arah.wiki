@@ -128,4 +128,4 @@
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/backlog-api/RESUMO_REORGANIZACAO_FINAL.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/backlog-api/RESUMO_REORGANIZACAO_FINAL.md)

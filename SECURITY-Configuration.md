@@ -462,4 +462,4 @@ await _auditService.LogAsync("user.blocked", userId, territoryId, targetId);
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/SECURITY_CONFIGURATION.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/SECURITY_CONFIGURATION.md)

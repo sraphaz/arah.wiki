@@ -968,4 +968,4 @@ backend/
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/61_USER_PREFERENCES_PLAN.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/61_USER_PREFERENCES_PLAN.md)

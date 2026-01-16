@@ -954,4 +954,4 @@ A base arquitetural é sólida, o código é de boa qualidade, e os testes são 
 
 ---
 
-**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/C:/Users/rapha/CursorRepos/araponga/docs/70_AVALIACAO_GERAL_APLICACAO.md)
+**📄 Documento completo**: [Ver no repositório](https://github.com/sraphaz/araponga/blob/main/docs/70_AVALIACAO_GERAL_APLICACAO.md)
