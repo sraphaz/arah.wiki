@@ -1,14 +1,65 @@
-﻿# Backlog API - Araponga
+﻿# Documentação Araponga
 
-**Data de Criação**: 2025-01-13  
-**Última Revisão**: 2025-01-13  
-**Objetivo**: Elevar a aplicação de 7.4-8.0/10 para 10/10 em todas as categorias  
-**Estimativa Total**: 380 dias sequenciais / ~170 dias com paralelização  
-**Status Atual**: 9.2/10 (após implementação das fases 1-7)
+**Última Atualização**: 2025-01-16
 
 ---
 
-## 📋 Índice
+## 📋 Índice Geral
+
+### 🎯 Visão e Produto
+- [Índice da Documentação](00-Índice)
+- [Visão do Produto](01-Visão-do-Produto)
+- [Roadmap](02-Roadmap)
+- [Backlog](03-Backlog)
+- [User Stories](04-User-Stories)
+- [Glossário](05-Glossário)
+
+### 🏗️ Arquitetura e Design
+- [Decisões Arquiteturais](10-Decisões-Arquiteturais)
+- [Arquitetura de Services](11-Arquitetura-de-Services)
+- [Modelo de Domínio](12-Modelo-de-Domínio)
+- [Domain Routing](13-Domain-Routing)
+
+### 🔧 Desenvolvimento e Implementação
+- [Plano de Implementação](20-Plano-de-Implementação)
+- [Revisão de Código](21-Revisão-de-Código)
+- [Análise de Coesão e Testes](22-Análise-de-Coesão-e-Testes)
+- [Implementação de Recomendações](23-Implementação-de-Recomendações)
+
+### 🛡️ Operações e Governança
+- [Moderação](30-Moderação)
+- [Admin e Observabilidade](31-Admin-e-Observabilidade)
+- [Rastreabilidade](32-Rastreabilidade)
+- [System Config e Work Queue](33-System-Config-e-Work-Queue)
+- [API - Lógica de Negócio](60-API-Lógica-de-Negócio)
+- [Preferências de Usuário](61-Preferências-de-Usuário)
+
+### 🔒 Segurança
+- [Configuração de Segurança](SECURITY-Configuration)
+- [Security Audit](SECURITY-Audit)
+
+### 📝 Histórico e Mudanças
+- [Changelog](40-Changelog)
+- [Contribuindo](41-Contribuindo)
+
+### 🚀 Produção e Deploy
+- [Avaliação Completa para Produção](50-Produção-Avaliação-Completa)
+- [Plano de Requisitos Desejáveis](51-Produção-Plano-Desejáveis)
+- [Avaliação Geral da Aplicação](70-Avaliação-Geral-Aplicação)
+- [Avaliação Completa da Aplicação](AVALIACAO-COMPLETA-APLICACAO)
+
+### 📊 Monitoramento e Operação
+- [Runbook](RUNBOOK)
+- [Troubleshooting](TROUBLESHOOTING)
+- [Incident Playbook](INCIDENT-Playbook)
+- [Monitoring](MONITORING)
+- [Metrics](METRICS)
+- [Media System](MEDIA-System)
+- [Deployment Multi-Instance](DEPLOYMENT-Multi-Instance)
+
+---
+
+## 📋 Backlog API
 
 ### 🎯 Visão Geral
 - [Resumo Executivo Estratégico](Resumo-Executivo-Estratégico)
