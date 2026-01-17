@@ -1,4 +1,6 @@
-﻿# 🦜 Araponga - Documentação Completa
+Para uma melhor experiência acesse: https://devportal.araponga.app/wiki/﻿
+
+# 🦜 Araponga - Documentação Completa
 
 **Status Atual**: 9.3/10 | **Fases Completas**: 1-8 ✅  
 **Última Atualização**: 2025-01-16
